@@ -59,23 +59,26 @@
   <rect x="0.5" y="0.5" width="1199" height="139" rx="20"
     fill="none" stroke="#FFFFFF" stroke-opacity="0.12"/>
 
+
 <text class="mono"
   x="600"
   y="58"
   text-anchor="middle"
-  font-size="17"
-  textLength="1080"
-  lengthAdjust="spacingAndGlyphs"
+  font-size="22"
+  letter-spacing="2"
   fill="#FFFFFF">
-  If you only do what you already know how to do, you will be nothing more than what you already are.<tspan class="blink" fill="#4169E1">_</tspan>
+  Create your own path. Leave your mark.<tspan class="blink" fill="#4169E1">_</tspan>
 </text>
-  <text class="mono"
-    x="600" y="112"
-    text-anchor="middle"
-    font-size="13"
-    letter-spacing="3"
-    fill="#FFFFFF"
-    fill-opacity="0.45">
-    <tspan fill="#4169E1">return</tspan> "let's build something great";
-  </text>
+
+<text class="mono"
+  x="600"
+  y="95"
+  text-anchor="middle"
+  font-size="13"
+  letter-spacing="3"
+  fill="#FFFFFF"
+  fill-opacity="0.45">
+  <tspan fill="#4169E1">return</tspan> "make it count";
+</text>
+
 </svg>
