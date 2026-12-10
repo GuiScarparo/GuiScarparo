@@ -91,4 +91,4 @@ Hi, I'm Guilherme. I'm 18 years old and a Systems Development Technician trained
 
 <br/>
 
-<img src="./assets/footer.svg" width="100%" alt="If you only do what you already know how to do, you will be nothing more than what you already are." />
+<img src="./assets/footer.svg" width="100%" alt="make path" />
