@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Thanks for visiting">
-  <title>Thanks for visiting</title>
+  <title>If you only do what you already know how to do, you will be nothing more than what you already are.</title>
   <defs>
     <linearGradient id="edgeL" x1="0" x2="1">
       <stop offset="0%" stop-color="#050505" stop-opacity="1"/>
@@ -30,6 +30,6 @@
     <rect x="900" y="0" width="300" height="140" fill="url(#edgeR)"/>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="139" rx="20" fill="none" stroke="#FFFFFF" stroke-opacity="0.12"/>
-  <text class="mono" x="600" y="52" text-anchor="middle" font-size="20" letter-spacing="6" fill="#FFFFFF">THANKS FOR VISITING<tspan class="blink" fill="#4169E1">_</tspan></text>
+  <text class="mono" x="600" y="52" text-anchor="middle" font-size="20" letter-spacing="6" fill="#FFFFFF">If you only do what you already know how to do, you will be nothing more than what you already are.<tspan class="blink" fill="#4169E1">_</tspan></text>
   <text class="mono" x="600" y="78" text-anchor="middle" font-size="13" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.45"><tspan fill="#4169E1">return</tspan> "let's build something great";</text>
 </svg>
